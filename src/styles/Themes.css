@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Base tokens (Light theme)
+   ========================================================================== */
+:root {
+  /* Text */
+  --ink: #17231c;
+  --muted: #68766d;
+  --text-subtle: #666666;
+  --editor-text: #292929;
+
+  /* Surfaces and borders */
+  --page-bg: #f4f7f4;
+  --surface: #ffffff;
+  --surface-muted: #f6f9f6;
+  --surface-selected: #e8f3eb;
+  --line: #c9d4cc;
+
+  /* Brand */
+  --brand: var(--app-accent-color-light, #18734c);
+  --brand-strong: color-mix(in srgb, var(--brand) 80%, #000000);
+  --brand-soft: color-mix(in srgb, var(--brand) 10%, #ffffff);
+  --brand-contrast: #ffffff;
+  --focus-ring: color-mix(in srgb, var(--brand) 24%, transparent);
+
+  /* Shape */
+  --ui-radius-control: 12px;
+  --ui-radius-card: 18px;
+  --ui-radius-panel: 20px;
+
+  /* Typography and scale */
+  --app-font-scale: 1;
+  --app-display-scale: 1;
+  --app-min-font-size: 0px;
+  --app-font-family: 'Inter', system-ui, sans-serif;
+  --app-serif-font-family: 'Times New Roman', serif;
+  --app-sans-font-family: system-ui, sans-serif;
+  --app-fixed-font-family: Consolas, 'Courier New', monospace;
+
+  font-family: var(--app-font-family);
+  color: var(--ink);
+  background: var(--page-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==========================================================================
+   Original dark themes
+   ========================================================================== */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #e8f0eb;
+  --muted: #a5b4aa;
+  --text-subtle: #b4c2b9;
+  --editor-text: #e5eee8;
+  --page-bg: #101a14;
+  --surface: #17231b;
+  --surface-muted: #1e2d23;
+  --surface-selected: rgba(92, 186, 125, .16);
+  --line: #506258;
+  --line-hover: #7bd6a0;
+  --brand: var(--app-accent-color-dark, #72d49a);
+  --brand-strong: color-mix(in srgb, var(--brand) 80%, #ffffff);
+  --brand-soft: color-mix(in srgb, var(--brand) 18%, #101a14);
+  --brand-contrast: #102117;
+  --focus-ring: color-mix(in srgb, var(--brand) 30%, transparent);
+}
+
+:root[data-theme='dark-blue'] {
+  color-scheme: dark;
+  --ink: #e9eefb;
+  --muted: #aeb9d0;
+  --text-subtle: #bcc8df;
+  --editor-text: #e7edff;
+  --page-bg: #0b1020;
+  --surface: #141d33;
+  --surface-muted: #1b2741;
+  --surface-selected: rgba(115, 154, 255, .16);
+  --line: #3d4b68;
+  --line-hover: #91b2ff;
+  --brand: #86aaff;
+  --brand-strong: #a9c2ff;
+  --brand-soft: rgba(92, 137, 239, .17);
+  --brand-contrast: #0b1020;
+  --focus-ring: rgba(134, 170, 255, .36);
+}
+
+:root[data-theme='dark-purple'] {
+  color-scheme: dark;
+  --ink: #f0eaff;
+  --muted: #c0b4d7;
+  --text-subtle: #d1c5e7;
+  --editor-text: #f0eaff;
+  --page-bg: #110d1f;
+  --surface: #1c1730;
+  --surface-muted: #28203f;
+  --surface-selected: rgba(177, 137, 255, .17);
+  --line: #514568;
+  --line-hover: #cfb7ff;
+  --brand: #c2a4ff;
+  --brand-strong: #ddcaff;
+  --brand-soft: rgba(177, 137, 255, .17);
+  --brand-contrast: #21163c;
+  --focus-ring: rgba(194, 164, 255, .36);
+}
+
+/* ==========================================================================
+   Editor-inspired themes
+   ========================================================================== */
+:root[data-theme='solarized-dark'] {
+  color-scheme: dark;
+  --ink: #93a1a1;
+  --muted: #839496;
+  --page-bg: #002b36;
+  --surface: #073642;
+  --surface-muted: #0a3f4d;
+  --line: #2a5560;
+  --brand: #268bd2;
+  --brand-contrast: #002b36;
+}
+
+:root[data-theme='solarized-light'] {
+  color-scheme: light;
+  --ink: #475b62;
+  --muted: #586e75;
+  --page-bg: #fdf6e3;
+  --surface: #fffbf0;
+  --surface-muted: #eee8d5;
+  --line: #d3cbb7;
+  --brand: #1f6fa8;
+  --brand-contrast: #ffffff;
+}
+
+:root[data-theme='dracula'] {
+  color-scheme: dark;
+  --ink: #f8f8f2;
+  --muted: #b4b9d4;
+  --page-bg: #282a36;
+  --surface: #313442;
+  --surface-muted: #383a4a;
+  --line: #565a74;
+  --brand: #bd93f9;
+  --brand-contrast: #282a36;
+}
+
+:root[data-theme='nord'] {
+  color-scheme: dark;
+  --ink: #eceff4;
+  --muted: #b8c2d4;
+  --page-bg: #2e3440;
+  --surface: #3b4252;
+  --surface-muted: #434c5e;
+  --line: #4c566a;
+  --brand: #88c0d0;
+  --brand-contrast: #2e3440;
+}
+
+:root[data-theme='monokai'] {
+  color-scheme: dark;
+  --ink: #f8f8f2;
+  --muted: #b3ae99;
+  --page-bg: #272822;
+  --surface: #30312a;
+  --surface-muted: #3e3d32;
+  --line: #5b5a4c;
+  --brand: #a6e22e;
+  --brand-contrast: #272822;
+}
+
+:root[data-theme='one-dark'] {
+  color-scheme: dark;
+  --ink: #d7dae0;
+  --muted: #9da5b4;
+  --page-bg: #282c34;
+  --surface: #2f343e;
+  --surface-muted: #353b45;
+  --line: #4b5263;
+  --brand: #61afef;
+  --brand-contrast: #1e2127;
+}
+
+:root[data-theme='tokyo-night'] {
+  color-scheme: dark;
+  --ink: #c0caf5;
+  --muted: #9aa5ce;
+  --page-bg: #1a1b26;
+  --surface: #24283b;
+  --surface-muted: #292e42;
+  --line: #414868;
+  --brand: #7aa2f7;
+  --brand-contrast: #1a1b26;
+}
+
+:root[data-theme='gruvbox-dark'] {
+  color-scheme: dark;
+  --ink: #ebdbb2;
+  --muted: #bdae93;
+  --page-bg: #282828;
+  --surface: #32302f;
+  --surface-muted: #3c3836;
+  --line: #665c54;
+  --brand: #fabd2f;
+  --brand-contrast: #282828;
+}
+
+:root[data-theme='catppuccin-mocha'] {
+  color-scheme: dark;
+  --ink: #cdd6f4;
+  --muted: #a6adc8;
+  --page-bg: #1e1e2e;
+  --surface: #28283a;
+  --surface-muted: #313244;
+  --line: #45475a;
+  --brand: #cba6f7;
+  --brand-contrast: #1e1e2e;
+}
+
+/* Shared values derived from each theme above */
+:root[data-theme='solarized-dark'],
+:root[data-theme='solarized-light'],
+:root[data-theme='dracula'],
+:root[data-theme='nord'],
+:root[data-theme='monokai'],
+:root[data-theme='one-dark'],
+:root[data-theme='tokyo-night'],
+:root[data-theme='gruvbox-dark'],
+:root[data-theme='catppuccin-mocha'] {
+  --text-subtle: var(--muted);
+  --editor-text: var(--ink);
+  --line-hover: var(--brand);
+  --surface-selected: color-mix(in srgb, var(--brand) 16%, transparent);
+  --brand-strong: color-mix(in srgb, var(--brand) 80%, var(--ink));
+  --brand-soft: color-mix(in srgb, var(--brand) 16%, var(--page-bg));
+  --focus-ring: color-mix(in srgb, var(--brand) 36%, transparent);
+}
