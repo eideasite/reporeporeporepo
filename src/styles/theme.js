@@ -14,7 +14,6 @@ export const APP_THEME_OPTIONS = [
   { title: 'Catppuccin Mocha', value: 'catppuccin-mocha' },
 ]
 
-// All colors live in themes.css, so switching only needs the data attribute.
 export function applyTheme(value, root = document.documentElement) {
   root.dataset.theme = value
 }
